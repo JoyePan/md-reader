@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="md-app-title">
+  <title id="md-app-title">MD Reader application icon</title>
+  <defs>
+    <linearGradient id="md-app-badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9A3F06"/>
+    </linearGradient>
+    <linearGradient id="md-app-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="md-app-card-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="md-app-card-clip">
+      <rect x="76" y="22" width="164" height="212" rx="22"/>
+    </clipPath>
+    <filter id="md-app-cast-only" x="-30%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="md-app-card-drop" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#451A03" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <!-- Back card -->
+  <g filter="url(#md-app-card-drop)">
+    <g clip-path="url(#md-app-card-clip)">
+      
+      <rect x="76" y="22" width="164" height="71" fill="#FBBF24"/>
+      <rect x="76" y="93" width="164" height="70" fill="#F59E0B"/>
+      <rect x="76" y="163" width="164" height="71" fill="#D97706"/>
+      <rect x="76" y="22" width="164" height="2" fill="#FFFFFF" opacity="0.40"/>
+      <rect x="76" y="92" width="164" height="1.5" fill="#78350F" opacity="0.18"/>
+      <rect x="76" y="162" width="164" height="1.5" fill="#78350F" opacity="0.18"/>
+      <!-- Heading bar in band 1 -->
+      <rect x="172" y="53" width="34" height="9" rx="4.5" fill="#FFFFFF" opacity="0.80"/>
+      <!-- Body lines in band 2 -->
+      <rect x="172" y="114" width="48" height="9" rx="4.5" fill="#FFFFFF" opacity="0.9"/>
+      <rect x="172" y="133" width="48" height="9" rx="4.5" fill="#FFFFFF" opacity="0.9"/>
+      <!-- Body lines in band 3 -->
+      <rect x="172" y="184.5" width="48" height="9" rx="4.5" fill="#FFFFFF" opacity="0.82"/>
+      <rect x="172" y="203.5" width="32" height="9" rx="4.5" fill="#FFFFFF" opacity="0.82"/>
+            
+      <!-- Soft cast shadow from the front badge, clipped inside card -->
+      <rect x="20" y="64" width="144" height="144" rx="24" fill="#451A03" opacity="0.36" filter="url(#md-app-cast-only)"/>
+      <rect x="18" y="60" width="142" height="142" rx="22" fill="#451A03" opacity="0.14" filter="url(#md-app-cast-only)"/>
+    </g>
+    <rect x="76.75" y="22.75" width="162.5" height="210.5" rx="21.25" fill="none" stroke="url(#md-app-card-rim)" stroke-width="1.5"/>
+    <rect x="76.5" y="22.5" width="163" height="211" rx="21.5" fill="none" stroke="#B45309" stroke-opacity="0.24" stroke-width="1"/>
+  </g>
+
+  <!-- Front product badge -->
+  <rect x="16" y="58" width="140" height="140" rx="22" fill="url(#md-app-badge)"/>
+  <rect x="16.75" y="58.75" width="138.5" height="138.5" rx="21.25" fill="none" stroke="url(#md-app-rim)" stroke-width="1.5"/>
+  <rect x="16.5" y="58.5" width="139" height="139" rx="21.5" fill="none" stroke="#702D04" stroke-opacity="0.42" stroke-width="1"/>
+
+  <!-- Monogram letter -->
+  <g fill="#FFFFFF" fill-rule="evenodd">
+    <path transform="translate(47.12 92.00) scale(0.7200)" d="M0 0 H21.5 L54 66 L86.5 0 H108 V100 H88.5 V31.5 L62.2 84.5 H45.8 L19.5 31.5 V100 H0 Z"/>
+  </g>
+</svg>
