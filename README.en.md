@@ -16,6 +16,12 @@ Includes multi-tab editing, formatted & source Markdown modes, KaTeX math, Merma
 
 ---
 
+## Screenshots
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![MD Reader Light Mode](screenshots/light.png) | ![MD Reader Dark Mode](screenshots/dark.png) |
+
 ## Highlights
 
 ### Family UI & Multi-tab

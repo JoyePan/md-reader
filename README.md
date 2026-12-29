@@ -16,6 +16,12 @@
 
 ---
 
+## 界面预览
+
+| 白天模式（浅色） | 夜间模式（深色） |
+| :---: | :---: |
+| ![MD Reader Light Mode](screenshots/light.png) | ![MD Reader Dark Mode](screenshots/dark.png) |
+
 ## 主要特性
 
 ### 家族化界面与多标签
