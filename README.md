@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src-tauri/icons/icon.png" alt="MD Reader Logo" width="128" />
+</p>
+
 # MD Reader
 
 [English](README.en.md) | **简体中文**
