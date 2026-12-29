@@ -10,9 +10,17 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Platform](<https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20(experimental)-lightgrey>)]()
 
-轻量、快速的桌面 Markdown 阅读器与编辑器，基于 **Tauri 2 + Vue 3 + Rust** 构建，与 **PQ Reader** 共享同一套界面外壳、家族化图标与精简工具栏设计语言。
+轻量、快速的桌面 Markdown 阅读器与编辑器，基于 **Tauri 2 + Vue 3 + Rust** 构建，与 **[PQ Reader](https://github.com/JoyePan/parquet-reader)** 共享同一套界面外壳、家族化图标与精简工具栏设计语言。
 
 支持多标签页、实时格式化与源码双模式编辑、数学公式、Mermaid 图表、代码高亮、文件树、跨文件全文搜索以及 PDF / PNG / HTML / DOCX 导出。
+
+<p>
+  <a href="https://github.com/JoyePan/md-reader/releases/download/v0.1.0/MD.Reader.0.1.0.x64.portable.exe"><b>⬇ Windows 便携版</b></a> ·
+  <a href="https://github.com/JoyePan/md-reader/releases/download/v0.1.0/MD.Reader.0.1.0.x64.setup.exe">Windows 安装版</a> ·
+  <a href="https://github.com/JoyePan/md-reader/releases/download/v0.1.0/MD.Reader_0.1.0_universal.dmg">macOS (.dmg)</a> ·
+  <a href="https://github.com/JoyePan/md-reader/releases/download/v0.1.0/MD.Reader_0.1.0_amd64.AppImage">Linux (AppImage)</a> ·
+  <a href="https://github.com/JoyePan/md-reader/releases/latest">全部下载 →</a>
+</p>
 
 ---
 
